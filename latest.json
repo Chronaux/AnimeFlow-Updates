@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 24,
-  "versionName": "0.5.2",
+  "versionCode": 25,
+  "versionName": "0.5.3",
   "packageName": "dev.animeflow",
-  "apkUrl": "https://github.com/Chronaux/AnimeFlow-Updates/releases/download/v0.5.2/AnimeFlow-0.5.2.apk",
-  "sha256": "c33657c3c05b9592344e4e4aa99c932b9ad4947140bc8e34fb45869005e6d0eb",
-  "notes": "fix(player): render transparent outlined subtitles (0.5.2)"
+  "apkUrl": "https://github.com/Chronaux/AnimeFlow-Updates/releases/download/v0.5.3/AnimeFlow-0.5.3.apk",
+  "sha256": "8eb9c7422f989e1f0dbc5baf1598df95517dcc4c6cf07ad1b348a1ccfcf5d8d2",
+  "notes": "fix(update): refresh foreground checks and bypass stale manifests (0.5.3)"
 }

@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 0,
-  "versionName": "0.0.0",
+  "versionCode": 23,
+  "versionName": "0.5.1",
   "packageName": "dev.animeflow",
-  "apkUrl": "",
-  "sha256": "",
-  "notes": "Первая подписанная сборка пока не опубликована."
+  "apkUrl": "https://github.com/Chronaux/AnimeFlow-Updates/releases/download/v0.5.1/AnimeFlow-0.5.1.apk",
+  "sha256": "b337ae438d9ffbf03bd17f419b5711d598e1df2c25dfb31c70b91c0b14fadfa9",
+  "notes": "fix(ci): read the exact APK package field before publishing"
 }

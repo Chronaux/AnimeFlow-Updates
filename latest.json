@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 27,
-  "versionName": "0.6.0",
+  "versionCode": 28,
+  "versionName": "0.6.1",
   "packageName": "dev.animeflow",
-  "apkUrl": "https://github.com/Chronaux/AnimeFlow-Updates/releases/download/v0.6.0/AnimeFlow-0.6.0.apk",
-  "sha256": "067f20582d4e014d830680f97b0a82fd6a3132e4d0443aeac60921cc139e240c",
-  "notes": "AnimeFlow 0.6.0 — выбор серверов, подготовка серий и новая библиотека\n\nПостепенная загрузка длинных списков серий, кеш видео и восстановление просмотра. Жесты плеера и подсказки AniSkip. Подборки, оценки, режим без спойлеров и резервные копии JSON."
+  "apkUrl": "https://github.com/Chronaux/AnimeFlow-Updates/releases/download/v0.6.1/AnimeFlow-0.6.1.apk",
+  "sha256": "3eeea095260038042eed621243f0f0f990fdb386ee2a292adb240fd2f82d64b6",
+  "notes": "AnimeFlow 0.6.1 — быстрый запуск серий и автопропуск\n\nПродолжайте просмотр с главной. В настройках плеера можно отдельно включить пропуск опенингов и эндингов. Следующая серия готовится перед титрами. Улучшены выбор 1080p с английскими субтитрами, восстановление после паузы и смены сети, а также удержание для ускорения до 2×."
 }

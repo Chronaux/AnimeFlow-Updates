@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 23,
-  "versionName": "0.5.1",
+  "versionCode": 24,
+  "versionName": "0.5.2",
   "packageName": "dev.animeflow",
-  "apkUrl": "https://github.com/Chronaux/AnimeFlow-Updates/releases/download/v0.5.1/AnimeFlow-0.5.1.apk",
-  "sha256": "b337ae438d9ffbf03bd17f419b5711d598e1df2c25dfb31c70b91c0b14fadfa9",
-  "notes": "fix(ci): read the exact APK package field before publishing"
+  "apkUrl": "https://github.com/Chronaux/AnimeFlow-Updates/releases/download/v0.5.2/AnimeFlow-0.5.2.apk",
+  "sha256": "c33657c3c05b9592344e4e4aa99c932b9ad4947140bc8e34fb45869005e6d0eb",
+  "notes": "fix(player): render transparent outlined subtitles (0.5.2)"
 }

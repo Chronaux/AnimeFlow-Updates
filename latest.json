@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 26,
-  "versionName": "0.5.4",
+  "versionCode": 27,
+  "versionName": "0.6.0",
   "packageName": "dev.animeflow",
-  "apkUrl": "https://github.com/Chronaux/AnimeFlow-Updates/releases/download/v0.5.4/AnimeFlow-0.5.4.apk",
-  "sha256": "1c69f06925d196ccbec93eb43884e988cff2be43fa7dc4f710c63c1f003539c4",
-  "notes": "Постеры AniList на главной и превью серий в карточке и плеере (0.5.4)"
+  "apkUrl": "https://github.com/Chronaux/AnimeFlow-Updates/releases/download/v0.6.0/AnimeFlow-0.6.0.apk",
+  "sha256": "067f20582d4e014d830680f97b0a82fd6a3132e4d0443aeac60921cc139e240c",
+  "notes": "AnimeFlow 0.6.0 — выбор серверов, подготовка серий и новая библиотека\n\nПостепенная загрузка длинных списков серий, кеш видео и восстановление просмотра. Жесты плеера и подсказки AniSkip. Подборки, оценки, режим без спойлеров и резервные копии JSON."
 }
